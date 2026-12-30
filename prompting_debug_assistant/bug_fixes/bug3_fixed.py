@@ -1,0 +1,15 @@
+#!/usr/bin/python3
+def calculate_average(numbers):
+    total = sum(numbers)
+    count = len(numbers)
+    if count == 0:
+        return None
+    average = total / count
+    return average
+
+
+numbers = []
+
+result = calculate_average(numbers)
+
+print(result)
